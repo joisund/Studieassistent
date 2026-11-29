@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="nb">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Studieassistent er en planlagt nettapp for studenter som kombinerer jobb og studier.">
+    <title>Studieassistent</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header frame">
+      <a class="wordmark" href="index.html">Studieassistent</a>
+      <nav aria-label="Sidenavigasjon">
+        <a href="#ukeplan">Eksempeluke</a>
+        <a href="https://github.com/joisund/Studieassistent">GitHub</a>
+      </nav>
+    </header>
+
+    <main class="frame">
+      <div class="hero">
+        <div class="intro">
+          <p class="status">I planleggingsfasen</p>
+          <h1>En studieuke som passer rundt vaktene dine.</h1>
+          <p class="lead">Studieassistent er en idé til en nettapp som samler fag, frister og turnus. Målet er å gjøre det enklere å finne en studieøkt som passer, også når uka endrer seg.</p>
+          <a class="button" href="#ukeplan">Se en eksempeluke</a>
+        </div>
+
+        <section class="week" id="ukeplan" aria-labelledby="week-heading">
+          <p class="week-caption">Fiktivt eksempel</p>
+          <h2 id="week-heading">En uke med kveldsvakt</h2>
+          <ol class="schedule">
+            <li>
+              <span class="day" aria-hidden="true">Tir</span>
+              <div><span class="event-label">Tirsdag · 15.30</span><strong>Fem kort om statistikk</strong></div>
+              <span class="tag study">15 min</span>
+            </li>
+            <li>
+              <span class="day" aria-hidden="true">Tir</span>
+              <div><span class="event-label">Tirsdag · 16.00</span><strong>Kveldsvakt</strong></div>
+              <span class="tag work">Jobb</span>
+            </li>
+            <li>
+              <span class="day" aria-hidden="true">Tor</span>
+              <div><span class="event-label">Torsdag · 14.00</span><strong>Regneoppgave om standardfeil</strong></div>
+              <span class="tag study">45 min</span>
+            </li>
+            <li>
+              <span class="day" aria-hidden="true">Fre</span>
+              <div><span class="event-label">Fredag · 16.00</span><strong>Lever statistikkoppgaven</strong></div>
+              <span class="tag due">Frist</span>
+            </li>
+          </ol>
+        </section>
+      </div>
+
+      <section class="source-note" aria-labelledby="source-heading">
+        <h2 id="source-heading">Fra øvingskort til fagstoff</h2>
+        <p>Hvis et svar er uklart, skal du kunne åpne siden eller lysbildet kortet bygger på. Et tema som sitter dårlig i en kort økt, kan bli en oppgave til neste gang du har bedre tid.</p>
+      </section>
+    </main>
+  </body>
+</html>

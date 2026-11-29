@@ -1,0 +1,23 @@
+# Lokal BMad-installasjon. Prosjektinnstillinger og planleggingsfiler ligger i Git.
+/.agents/skills/bmad-*/
+/_bmad/*
+!/_bmad/custom/
+/_bmad/custom/*.user.toml
+/.uv-cache/
+
+# Lokale innstillinger, nøkler og studiemateriale.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+/uploads/
+/private/
+/.local/
+
+# Verktøy og genererte filer.
+node_modules/
+__pycache__/
+.venv/
+Thumbs.db
+.DS_Store
