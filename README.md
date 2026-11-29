@@ -37,7 +37,7 @@ Etter kloning kan du åpne den lokale filen `site/index.html` i nettleseren for 
 docker compose up -d --wait
 ```
 
-Siden er da tilgjengelig på `http://127.0.0.1:18082`. Bruk `docker compose down` for å stoppe den. Planlagt nettadresse er `https://studie.bussassistent.com`.
+Siden er da tilgjengelig på `http://127.0.0.1:18082`. Bruk `docker compose down` for å stoppe den. Du kan også se den på [studie.bussassistent.com](https://studie.bussassistent.com).
 
 ### Planlegging i Codex
 
